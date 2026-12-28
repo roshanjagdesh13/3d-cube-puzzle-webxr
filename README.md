@@ -1,6 +1,7 @@
 # 3D Color Cube Puzzle | Unity prototype
 
-A Unity/C# color-placement and pattern-scoring prototype. This repository contains Unity project source, not a standalone browser game. The legacy WebXR, PWA, and HTML Canvas design notes describe intended or earlier approaches; they are not verified releases of the current project.
+**8 colors · 2 scoring patterns**<br>
+Unity/C# puzzle prototype with grid snapping, combo scoring, lines of 3 or more tiles and 2×2 matches. WebXR is a design concept only.
 
 ## Open the project
 
